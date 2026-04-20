@@ -1,0 +1,14 @@
+QA-LSM Benchmark Results
+==================================================
+
+Number of queries: 50
+Number of runs: 3
+Total queries executed: 150
+
+LATENCY METRICS
+--------------------------------------------------
+Metric              Baseline    QA-LSM    Improvement
+Median (ms)           100.6       76.2    24.3%
+P95 (ms)              129.5       98.9    23.6%
+Mean (ms)              99.8       76.3
+Std Dev (ms)           16.4       12.6

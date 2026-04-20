@@ -1,0 +1,5 @@
+# QA-LSM Dependencies
+# Minimal requirements for benchmark suite
+
+# No external dependencies - uses Python standard library only
+# Python 3.8+ recommended
